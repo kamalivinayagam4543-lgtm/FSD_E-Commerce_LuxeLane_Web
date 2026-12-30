@@ -1,5 +1,5 @@
 
-# ShopEase – Project Brief
+# LuxeLane – Project Brief
 
 ## 1. Project Overview
 ShopEase is an e-commerce website for selling products online.
